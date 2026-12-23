@@ -4,7 +4,7 @@ Global internships and full-time roles at every seniority level, collected by Hi
 
 [Browse jobs on HireLab](https://hirelab.ai/jobs?utm_source=github&utm_medium=community&utm_campaign=public-job-repos&utm_content=business-operations-jobs-jobs) · [Check your resume](https://hirelab.ai/ats-resume-checker?utm_source=github&utm_medium=community&utm_campaign=public-job-repos&utm_content=business-operations-jobs-ats-checker)
 
-Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 36 internships and 1679 full-time roles matched this field and the last 30 days of source publication dates. This is a snapshot, and listings can close afterward.
+Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 36 internships and 1631 full-time roles matched this field and the last 30 days of source publication dates. This is a snapshot, and listings can close afterward.
 
 [All internships](lists/internships/README.md) · [All full-time roles](lists/full-time/README.md) · [CSV](jobs.csv) · [JSON](jobs.json) · [Method](METHOD.md)
 
@@ -53,10 +53,10 @@ Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 36 internshi
 | Meteor Education | Executive Assistant | Remote, US | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/7944F45CD2>) |
 | United Mechanical | Project Manager - Plumbing | Alameda, CA, US; San Jose, CA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/28B22A4892>) |
 | Vego Garden | Warehouse Associate Driver | Greater Hourston, TX, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/94C2912E1C>) |
-| Weekday AI | SVP Investment Operations Lead | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/B99CE393E6>) |
 | Albert Bartlett | Warehouse Supervisor - Chilled Division | Boston, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/36EF423E1B>) |
 | Mitsis Group | HR Specialist - Mitsis Ramira &#124; Κως | Kos, Southern Aegean, GR | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/FE50B4ED5F>) |
 | TDS Global Solutions | VP, Operations - Mexico | Mexicali, B&#46;C&#46;, MX; Tijuana, B&#46;C&#46;, MX | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/35D4224A27>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Savannah, GA, US | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/084E5074CE>) |
 
 ## Follow updates
 

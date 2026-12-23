@@ -22,7 +22,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Meteor Education | Executive Assistant | Remote, US | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/7944F45CD2>) |
 | United Mechanical | Project Manager - Plumbing | Alameda, CA, US; San Jose, CA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/28B22A4892>) |
 | Vego Garden | Warehouse Associate Driver | Greater Hourston, TX, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/94C2912E1C>) |
-| Weekday AI | SVP Investment Operations Lead | Bengaluru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/B99CE393E6>) |
 | Albert Bartlett | Warehouse Supervisor - Chilled Division | Boston, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/36EF423E1B>) |
 | Mitsis Group | HR Specialist - Mitsis Ramira &#124; Κως | Kos, Southern Aegean, GR | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/FE50B4ED5F>) |
 | TDS Global Solutions | VP, Operations - Mexico | Mexicali, B&#46;C&#46;, MX; Tijuana, B&#46;C&#46;, MX | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/35D4224A27>) |
@@ -49,7 +48,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | United Placement Group | Appointment Setter - $16/hr &#43; $50 Per Appointment - On Site Only | Bradenton, FL, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/775D3AAA41>) |
 | D2B | Operations &amp; Office Manager &#40;AU Experience&#41; | Remote, Metro Manila, PH; Remote, PH | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/300CADDBCA>) |
 | VillageReach | Senior Program Manager - ROHA &#40;Rapid Response Outreach &amp; Humanitarian Action&#41; | Kinshasa, CD | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/7B372E132B>) |
-| Weekday AI | Senior Executive Talent Acquisition | Gurugram, HR, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/5077C73898>) |
 | Karo Healthcare | NPD Procurement Manager | Stockholm, Stockholm County, SE | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/03662710E4>) |
 | THX Ltd | HR Executive | Milton Keynes, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/F572CA3825>) |
 | Applus&#43; | Assistant Operations Manager &#40;Cleanliness&#41; | Jeddah, Makkah Province, SA | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/5540A88CBF>) |
@@ -63,7 +61,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Huble | Technical CRM Project Manager &#124; UK | Remote, London, England, GB | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/CBF08275A8>) |
 | Survey Solutions | Operations Manager - Utility Surveying | Colchester, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/6A8364F95B>) |
 | BlackStone eIT | 365 Finance &amp; Operations &#40;UAE HR &amp; PAYROLL TECHNO-FUNCTIONAL CONSULTANT&#41; | Dubai, AE | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/59B52814B7>) |
-| Keywords Studios | FQA Project Manager - Gurgaon | Gurugram, HR, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/3A060170F0>) |
 | OpenDataJobs | Senior Engagement Program Manager | Washington, DC, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/17361C9F3B>) |
 | Ηπειρωτική Βιομηχανία Εμφιαλώσεων Α&#46;Ε&#46; &#40;ΒΙΚΟΣ&#41; | Inventory Specialist | Ioannina, Epirus, GR | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/955917EBF4>) |
 | Infopro Digital Services Limited | Director of Revenue Operations | London, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/3206050537>) |
@@ -75,7 +72,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Weekday AI | Talent Acquisition Specialist | Ballabhgarh, RJ, IN; Faridabad, HR, IN; Pirthla, HR, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/B8C819350A>) |
 | Shiftmove | Team Lead Talent Acquisition &#40;all genders&#41; | Berlin, BE, DE | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/D48776413B>) |
 | Paired | Supply Chain Operations Manager at DTC Supplement Brand &#40;Remote, Worldwide&#41; | Remote, ES; Remote, MY; Remote, RO; Remote, SG; Remote, TW; Remote, VN | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/9C686747F6>) |
-| Weekday AI | Project Manager | Bengaluru, KA, IN; New Delhi, DL, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/F7D5910C41>) |
 | Activate Interactive Pte Ltd | Business Analyst - A26509 | Singapore, SG | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/1ABE02C6E4>) |
 | Clinigen | Warehouse Assistants &#40;2 Positions&#41; - Māngere, Auckland &#124; February 2027 Start | Māngere, Auckland, NZ | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/98C1B87590>) |
 | LVIS | Tech Recruiter / HR Generalist | Palo Alto, CA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/7152D7C0F0>) |
@@ -142,11 +138,9 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | MWC Pharmacy | Shipping, Receiving &amp; Inventory Specialist | Lenexa, KS, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/D4E7D85D9B>) |
 | Credence | Adversary Surface-to-Surface &#40;S2S&#41; Weapons Operations Analyst 4&#46;43 | Shaw Air Force Base, SC, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/70AE3187C0>) |
 | The AmeriLux Family of Companies | Project Manager | De Pere, WI, US; Green Bay, WI, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/E4ACC346E2>) |
-| Sago | Project Manager - Full Service | Gurugram, HR, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/4FBB723546>) |
 | Valsoft Corporation | Director, Product Adoption Operations | Remote, CA; Remote, Calgary, AB, CA; Remote, Halifax, NS, CA; Remote, Toronto, ON, CA; Remote, Winnipeg, MB, CA | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/E05C6BEB39>) |
 | Vinmar International | Logistics &amp; Customer Service Representative | Naucalpan de Juárez, Méx&#46;, MX | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/54355B8C52>) |
 | Aviso Wealth | Facilities Administrative Assistant | Toronto, ON, CA | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/2E28220B3B>) |
-| Weekday AI | HR Specialist | Jaipur, RJ, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/7C44BF6CBC>) |
 | National Star Services | Warehouse Worker | Portland, OR, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/C19B1F3314>) |
 | New Flyer | Supply Chain Business Analyst | Crookston, MN, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/E3D7A72E65>) |
 | Bauer Media Outdoor | Project Manager - Streetworks &amp; Utilities &#40;Infrastructure&#41; - FTC 24 mont | Dartford, England, GB; London, England, GB | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/A0CE42F9D8>) |
@@ -169,7 +163,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Ooak | Senior Technical Recruiter | Paris, Île-de-France, FR | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/8C537893B7>) |
 | Thorlabs | Inventory Control Clerk I | Newton, NJ, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/DEF6C5EF6F>) |
 | Arondite | Go-to-market Operations | London, England, GB | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/90E147B367>) |
-| Horizontal Digital | Associate Project Manager | Jaipur, RJ, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/916260C5CE>) |
 | Storytoys | Principal, Production Systems &amp; Operations | Dublin, County Dublin, IE | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/D453730EE6>) |
 | Ali Lavoro | HR Account | San Vito al Tagliamento, Friuli-Venezia Giulia, IT | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/7046482340>) |
 | Wifinity | Field Operations Engineer - Oxford | Oxford, England, GB | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/37F53E8D42>) |
@@ -183,7 +176,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Neo Group | Business Analyst &#40;CRM&#41; | Almaty, Almaty Region, KZ; Minsk, Minsk Region, BY; Tashkent, UZ; Tbilisi, GE; Yerevan, AM | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/29B07D7AAF>) |
 | Vero HR Ltd | Operations Administrator | Basingstoke, England, GB | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/3DC77316C3>) |
 | Intrepid Asia | Senior Finance Executive &#40;Inventory &amp; Cost&#41; | Bangkok, TH | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/64C69F84E2>) |
-| Red Ospreys | Operations Executive | Ahmedabad, GJ, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/0D4D9A4B15>) |
 | ALUMIL | Recruiter | Thessaloniki, Central Macedonia, GR | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/79F771E7A4>) |
 | 2C2P | Manager, Operations &#40;SME&#41; | Manila, Metro Manila, PH | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/60E19C3596>) |
 | Doctor Care Anywhere | Procurement &amp; Legal Operations Associate | London, England, GB | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/43F959940D>) |
@@ -206,3 +198,11 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Müller&#96;s Solutions | SAP Functional Lead Manufacturing Quality and Warehouse | Al Khobar, Eastern Province, SA; Bengaluru, KA, IN; Cairo, Cairo Governorate, EG; Dubai, AE; Karachi, Sindh, PK | onsite | 2026-12-20 | [Apply](<https://apply.workable.com/j/036327EEFC>) |
 | Chooch | Forward Deployed Engineer - Inventory Control Tower | Remote, US | remote | 2026-12-20 | [Apply](<https://apply.workable.com/j/9EB8AE3D06>) |
 | Laundryheap | Operations Associate | London, England, GB | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/157914D1B5>) |
+| Nation Security | Full Cycle Bilingual Recruiter | Doral, FL, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/9072D10F7B>) |
+| Nation Security | Human Resources Manager | Doral, FL, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/36D2F678EA>) |
+| tmp | HR Coordinator | London, England, GB | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/5DB79DB282>) |
+| Stage 3 Separation | Administrative Assistant - Field Operations | Midland, TX, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/1E28166DB3>) |
+| AOSense, Inc&#46; | Project Manager | Fremont, CA, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/F9B1678F4C>) |
+| Sentient Industries | Business Operations Associate | Austin, TX, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/A0735A6D20>) |
+| TransWest Mobility | Transportation Program Manager | Seattle, WA, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/BCF7C149A4>) |
+| TB86 Talent | Electrical Technology Construction Project Manager | Montgomery, AL, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/44B5E78314>) |

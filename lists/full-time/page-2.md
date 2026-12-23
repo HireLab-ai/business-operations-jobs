@@ -6,14 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Nation Security | Full Cycle Bilingual Recruiter | Doral, FL, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/9072D10F7B>) |
-| Nation Security | Human Resources Manager | Doral, FL, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/36D2F678EA>) |
-| tmp | HR Coordinator | London, England, GB | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/5DB79DB282>) |
-| Stage 3 Separation | Administrative Assistant - Field Operations | Midland, TX, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/1E28166DB3>) |
-| AOSense, Inc&#46; | Project Manager | Fremont, CA, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/F9B1678F4C>) |
-| Sentient Industries | Business Operations Associate | Austin, TX, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/A0735A6D20>) |
-| TransWest Mobility | Transportation Program Manager | Seattle, WA, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/BCF7C149A4>) |
-| TB86 Talent | Electrical Technology Construction Project Manager | Montgomery, AL, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/44B5E78314>) |
 | Samsung SDS America | Warehouse Inbound Supervisor &#40;EM7232&#41; | Fort Worth, TX, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/E23CFE9DD4>) |
 | Vivant | Telecom Equipment Staging &amp; Inventory Technician | Farmers Branch, TX, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/7E3BAC6278>) |
 | Senseye | Technical Program Manager | Austin, TX, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/BE3A26529F>) |
@@ -58,7 +50,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | BCA Services | Senior Program Manager | Gaithersburg, MD, US; Washington, DC, US; White Oak, MD, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/C883783CB1>) |
 | Community Hospital Corporation | Pharmacy Procurement Specialist/Pharmacy Buyer | Plano, TX, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/C27BFB356D>) |
 | Community Hospital Corporation | Manager, GPO Account Management &#40;Supply Chain&#41; | Plano, TX, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/8B97C1B912>) |
-| Weekday AI | Operations Manager Events | Mumbai, MH, IN; New Delhi, DL, IN; Noida, UP, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/ED9F1BEE01>) |
 | One Park Financial | Senior Recruiter | Santiago de los Caballeros, Santiago, DO | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/184F5D58B1>) |
 | Roberts Oxygen Company | Warehouse Operator | Baltimore, MD, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/2EC3808829>) |
 | One Federal Solution | Administrative Specialist | Montgomery, AL, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/4A2D31E51E>) |
@@ -80,14 +71,10 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Activate Interactive Pte Ltd | Project Manager - A26501 | Singapore, SG | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/BC412CE75A>) |
 | Stranger Soccer | Specialist, Operations | Remote, CMX, MX; Remote, National Capital Region, PH | remote | 2026-12-18 | [Apply](<https://apply.workable.com/j/7622937632>) |
 | Excelya | Regulatory Submission Project Manager | Remote, Boulogne-Billancourt, Île-de-France, FR | remote | 2026-12-18 | [Apply](<https://apply.workable.com/j/D68DEE1BF1>) |
-| Interpath Advisory | Talent Acquisition &#124; Assistant Manager | Gurugram, HR, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/18994A1688>) |
 | Pact Coffee | Inventory and Logistics Manager | Haslemere, England, GB | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/BF0020F12C>) |
 | OpenBet | HR Operations Partner | London, England, GB | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/6232D7985F>) |
 | MSL Engineering | Mechanical Project Manager | Dresden, SN, DE | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/A177F718A8>) |
-| Aura Technologies | Business Analyst / Product Owner | Chennai, TN, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/C28A16C51D>) |
 | Hunt St | Administrative Assistant &#40;027 - 1587&#41; | Remote, PH | remote | 2026-12-18 | [Apply](<https://apply.workable.com/j/2472B7D001>) |
-| Laundryheap | Operations Coordinator | Bengaluru, KA, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/6DAF067CD4>) |
-| Laundryheap | Logistics &amp; Operations Associate | Bengaluru, KA, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/1636447874>) |
 | Sakana AI | Project Manager &#40;Global Account&#41; | 港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/AC41DE2F38>) |
 | Porsche Asia Pacific | Specialist Human Resources | Singapore, SG | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/8D16F4FE14>) |
 | MarBella Collection | Βοηθός Αποθήκης &#40;Warehouse Assistant&#41; &#124; Elix, Parga &#124; Season 2027 | Perdika, Epirus, GR | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/5117501BF2>) |
@@ -180,7 +167,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Actionline Ltd&#46; | Junior Banking Operations Analyst | Athens, Attica, GR | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/4EEF922D0C>) |
 | Quandela | Technical Support &amp; Operations Engineer | Massy, Île-de-France, FR | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/5EF4515F30>) |
 | Euronet – Payments Infrastructure Segment | Junior HR Generalist | Athens, Attica, GR | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/77168DE053>) |
-| 2070Health | City Operations Manager - Contractual role | Bengaluru, KA, IN | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/9473E87000>) |
 | Ella Hotels and Resorts | Human Resources Generalist | Marousi, Attica, GR | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/8E2843577E>) |
 | Manila Recruitment | Talent Acquisition Senior Specialist &#40;w/ US Recruitment&#41; - MULTIPLE HEADCOUNTS | Makati City, Metro Manila, PH | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/B46C9A172E>) |
 | Anglo-Eastern Ship Management | Fleet Operations Officer - JR401 | Navi Mumbai, MH, IN | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/B22CC96E56>) |
@@ -206,3 +192,17 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Denis Development | Recruiter / Salesperson | Indianapolis, IN, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/16E13992BE>) |
 | Association of Universites for Research in Astronomy &#40;AURA&#41; | Senior Human Resources Generalist | Boulder, CO, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/B60A4EDB3C>) |
 | Consigli Construction | Recruiter | Albany, NY, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/846B0387BD>) |
+| Catholic Charities, Archdiocese of New York | Administrative Assistant - 2001721 | The Bronx, NY, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/5793B8F39D>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Concord, NC, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/0E85DED437>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Provo, UT, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/C9413504BC>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Melbourne, FL, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/385C817C34>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, El Paso, TX, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/CD9720D51A>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Grand Rapids, MI, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/0B5EC116A0>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Clearwater, FL, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/3B1A115BCC>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, West Palm Beach, FL, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/0B9A905F2A>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Wichita, KS, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/78356EAC2E>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Augusta, GA, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/11BCA4E7FE>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Baton Rouge, LA, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/E3C1BD3729>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Springfield, MO, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/173B109B7D>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Columbia, MO, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/C51E514833>) |
+| Guidant Financial | Retirement Plan Operation Specialist | Remote, Macon, GA, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/AA520DE674>) |

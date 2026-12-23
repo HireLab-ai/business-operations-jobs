@@ -6,20 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Catholic Charities, Archdiocese of New York | Administrative Assistant - 2001721 | The Bronx, NY, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/5793B8F39D>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Concord, NC, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/0E85DED437>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Provo, UT, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/C9413504BC>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Melbourne, FL, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/385C817C34>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, El Paso, TX, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/CD9720D51A>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Grand Rapids, MI, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/0B5EC116A0>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Clearwater, FL, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/3B1A115BCC>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, West Palm Beach, FL, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/0B9A905F2A>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Wichita, KS, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/78356EAC2E>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Augusta, GA, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/11BCA4E7FE>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Baton Rouge, LA, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/E3C1BD3729>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Springfield, MO, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/173B109B7D>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Columbia, MO, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/C51E514833>) |
-| Guidant Financial | Retirement Plan Operation Specialist | Remote, Macon, GA, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/AA520DE674>) |
 | Guidant Financial | Retirement Plan Operation Specialist | Remote, Richardson, TX, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/46F88672C1>) |
 | Guidant Financial | Retirement Plan Operation Specialist | Remote, Southlake, TX, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/63BA33FBDB>) |
 | Jolera | Service Implementation Project Manager | Remote, Bucharest, RO | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/6814869CCF>) |
@@ -61,7 +47,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Your Retreats Ltd | Purchasing Administrator &#40;Construction&#41; | Clayton-le-Moors, England, GB | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/50051215FF>) |
 | AGT Group | Project Manager, Mechanical Engineer | Athens, Attica, GR; Corinth, Peloponnese Region, GR | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/4AE8849584>) |
 | Pharmathen | Quality Operations Officer | Sapes, East Macedonia and Thrace, GR | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/ED053AF092>) |
-| Origin | Talent Acquisition Executive | Bengaluru, KA, IN | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/D5C86120DB>) |
 | getolo GmbH | Operations Team Lead dentolo - Hybrid &#40;all genders&#41; | Berlin, BE, DE | hybrid | 2026-12-16 | [Apply](<https://apply.workable.com/j/67F1C42948>) |
 | Ali Lavoro | HR Account | Rozzano, Lombardia, IT | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/409CFF0D24>) |
 | D2B | AP - Procurement / Buyer’s Assistant &#124; Remote South Africa / Fluent German | Remote, ZA | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/824FA5C2AC>) |
@@ -170,7 +155,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | VitalHire | PT - Perm - $58-62/hr &#124; Stockton, CA &#124; Days | Stockton, CA, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/30F171B9F3>) |
 | VitalHire | PTA - Perm - $36-42/hr &#124; Culver City, CA &#124; Days | Culver City, CA, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/0FD9117A18>) |
 | VitalHire | PT - Perm - $49-55/hr &#124; Torrance, CA &#124; Days | Torrance, CA, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/B26C6880EF>) |
-| 2070Health | Venture Studio Operations Executive | Mumbai, MH, IN | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/C5325C32A7>) |
 | Pearl | Executive Assistant - | Remote, Bogotá, Bogota, CO; Remote, CDMX, MX; Remote, Caracas, Dto&#46; Capital, VE; Remote, Central Visayas, PH; Remote, Metro Manila, PH; Remote, São Paulo, SP, BR | remote | 2026-12-15 | [Apply](<https://apply.workable.com/j/C59161771F>) |
 | D-ploy | Lead BIS Operations Manager - North America | Boston, MA, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/D1202BE2EA>) |
 | moomoo | Web3 Growth &amp; Commercial Operations Manager | Hong Kong, HK; Shenzhen, Guangdong Province, CN | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/AE4EA1FFF9>) |
@@ -184,7 +168,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Sentec | Head of Logistics | Therwil, BL, CH | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/3FFBADF33B>) |
 | Asso&#46;subsea | Civil Procurement Engineer | Eleusis, Attica, GR | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/FCD0E41EB0>) |
 | YouTrip | Security Operations Lead | Singapore, SG | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/D0623B30E8>) |
-| YouTrip | Security Operations Lead | Bengaluru, KA, IN | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/DD8099945E>) |
 | Rotana Hotels | Human Resources Clerk | Amman, Amman Governorate, JO | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/E948F229E8>) |
 | Rotana Hotels | Talent Acquisition Manager | Abu Dhabi, AE | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/DEABD29D69>) |
 | Rotana Hotels | Director of Talent Acquisition | Abu Dhabi, AE | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/62FA14A4D3>) |
@@ -206,3 +189,20 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | R-2 Contractors | Utility Scale Power &amp; Renewables Project Manager | Boise, ID, US; Dallas, TX, US; Denver, CO, US; Kansas City, MO, US; Phoenix, AZ, US; Portland, OR, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/C978B26A3A>) |
 | Procon Consulting | Business Analyst | Remote, Tampa, FL, US | remote | 2026-12-14 | [Apply](<https://apply.workable.com/j/BC247ACE71>) |
 | Keller Executive Search | Supply Chain Manager &#40;A&amp;D Manufacturing&#41; | Santa Clarita, CA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/88020FA102>) |
+| Delaware Nation Industries | Warehouse Specialist - 204102 | Monterey, CA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/C298B3AA49>) |
+| Consigli Construction | Recruiter | Boston, MA, US; Milford, MA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/EA02970E12>) |
+| Aladdin Bail Bonds | Santa Ana, CA- Bond Coordinator &#40;$19-$21/hr&#41; | Santa Ana, CA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/7E38C8F14E>) |
+| Aladdin Bail Bonds | El Monte, CA- Bond Coordinator &#40;$19-$21/hr&#41; | El Monte, CA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/51139450CA>) |
+| Phasor Engineering Inc | Project Manager - Substation &amp; Transmission Line | Burnaby, BC, CA; Calgary, AB, CA; Edmonton, AB, CA; Mississauga, ON, CA; Winnipeg, MB, CA | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/7B430EE3A9>) |
+| Murmuration | Senior IT Program Manager | Remote, US | remote | 2026-12-14 | [Apply](<https://apply.workable.com/j/AC592D49A1>) |
+| Patterns Behavioral Services, Inc&#46; | Operations Coordinator - Dearborn, MI - Full Time | Dearborn, MI, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/2D95CF636E>) |
+| Fulfillment IQ | Staff Supply Chain Simulation Scientist | Toronto, ON, CA | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/3F7242BAB8>) |
+| Release Recovery | Senior Manager/Director of Revenue Operations | Harrison, NY, US; New York, NY, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/D761E399BF>) |
+| One Federal Solution | Vehicle Fleet Operations Specialist | Arlington, VA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/58BBAB296F>) |
+| Gear Up Sports | Bilingual Operations Supervisor | Statesville, NC, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/569E885939>) |
+| Hunter Recruitment Advisors | Warehouse and Fleet Manager - Plumbing | Orange, CA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/4F5B0C12A7>) |
+| R-2 Contractors | Construction Sr&#46; Talent Acquisition Specialist | Bend, OR, US; Gilbert, AZ, US; Phoenix, AZ, US; Prineville, OR, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/9FACD2CAE7>) |
+| Navarro Inc&#46; | Program Manager 1 &#40;4059&#41; | Los Alamos, NM, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/08EA6DF531>) |
+| Scout Clean Energy | Project Manager, New Projects Development | Boulder, CO, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/3ED994FD5B>) |
+| Aladdin Bail Bonds | Ukiah, CA- Administrative Coordinator | Ukiah, CA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/D9AFB2EBB7>) |
+| Blueprint Search Group | Mechanical Project Manager | Hickory, NC, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/B553DB8D20>) |
